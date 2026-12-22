@@ -15,3 +15,7 @@ The original TCGA discovery and PUMC evaluation are retrospective. CN-CC RNA and
 ## Provenance
 
 The original local code snapshots and their timing are described in the manuscript analysis history. This release is a later archive of the scripts and does not independently timestamp the original analysis.
+
+## Historical discovery scripts
+
+The analysis directory includes the historical gene-expression regression, TCGA-only selection, signature definition and sensitivity scripts. They require the corresponding historical inputs. These scripts document the retrospective selection process.
